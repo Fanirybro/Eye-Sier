@@ -1,0 +1,9 @@
+.git
+.gitignore
+.env
+.env.local
+.DS_Store
+node_modules/
+.eslintrc.cjs
+README.md
+NOTE.md
