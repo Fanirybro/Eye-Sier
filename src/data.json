@@ -1,0 +1,142 @@
+{
+  "contacts": [
+    { "id": 1, "name": "Maman", "phone": "0322123456" },
+    { "id": 2, "name": "Papa", "phone": "0321654789" },
+    { "id": 3, "name": "Rakoto", "phone": "0340987654" },
+    { "id": 4, "name": "Noro", "phone": "0345123789" }
+  ],
+  "messages": [
+    {
+      "id": 1,
+      "sender": "Maman",
+      "phone": "0322123456",
+      "timestamp": "14:30",
+      "content": "Tu as mangé ? N'oublie pas tes médicaments.",
+      "read": false
+    },
+    {
+      "id": 2,
+      "sender": "Rakoto",
+      "phone": "0340987654",
+      "timestamp": "12:15",
+      "content": "On se voit ce soir au café ?",
+      "read": false
+    },
+    {
+      "id": 3,
+      "sender": "Orange Money",
+      "phone": "5000",
+      "timestamp": "10:45",
+      "content": "Vous avez reçu 50000 Ar de Noro. Solde : 125000 Ar.",
+      "read": true
+    }
+  ],
+  "ussd_operators": [
+    {
+      "id": "airtel",
+      "name": "AIRTEL",
+      "phoneNumber": "033 00 000 00",
+      "services": [
+        {
+          "id": "mon_numero",
+          "name": "MON NUMÉRO",
+          "type": "number"
+        },
+        {
+          "id": "credit",
+          "name": "CRÉDIT",
+          "type": "credit_menu",
+          "options": [
+            { "id": "credit_restant", "name": "MON CRÉDIT RESTANT" },
+            { "id": "acheter_500", "name": "ACHETER CRÉDIT 500AR" },
+            { "id": "acheter_1000", "name": "ACHETER CRÉDIT 1000AR" }
+          ]
+        },
+        {
+          "id": "offre_appel",
+          "name": "OFFRE APPEL",
+          "type": "dev"
+        },
+        {
+          "id": "offre_internet",
+          "name": "OFFRE INTERNET",
+          "type": "dev"
+        }
+      ]
+    },
+    {
+      "id": "orange",
+      "name": "ORANGE",
+      "phoneNumber": "032 00 000 00",
+      "services": [
+        {
+          "id": "mon_numero",
+          "name": "MON NUMÉRO",
+          "type": "number"
+        },
+        {
+          "id": "credit",
+          "name": "CRÉDIT",
+          "type": "credit_menu",
+          "options": [
+            { "id": "credit_restant", "name": "MON CRÉDIT RESTANT" },
+            { "id": "acheter_500", "name": "ACHETER CRÉDIT 500AR" },
+            { "id": "acheter_1000", "name": "ACHETER CRÉDIT 1000AR" }
+          ]
+        },
+        {
+          "id": "offre_appel",
+          "name": "OFFRE APPEL",
+          "type": "dev"
+        },
+        {
+          "id": "offre_internet",
+          "name": "OFFRE INTERNET",
+          "type": "dev"
+        }
+      ]
+    },
+    {
+      "id": "telma",
+      "name": "TELMA",
+      "phoneNumber": "034 00 000 00",
+      "services": [
+        {
+          "id": "mon_numero",
+          "name": "MON NUMÉRO",
+          "type": "number"
+        },
+        {
+          "id": "credit",
+          "name": "CRÉDIT",
+          "type": "credit_menu",
+          "options": [
+            { "id": "credit_restant", "name": "MON CRÉDIT RESTANT" },
+            { "id": "acheter_500", "name": "ACHETER CRÉDIT 500AR" },
+            { "id": "acheter_1000", "name": "ACHETER CRÉDIT 1000AR" }
+          ]
+        },
+        {
+          "id": "offre_appel",
+          "name": "OFFRE APPEL",
+          "type": "dev"
+        },
+        {
+          "id": "offre_internet",
+          "name": "OFFRE INTERNET",
+          "type": "dev"
+        }
+      ]
+    }
+  ],
+  "emergencyContacts": [
+    { "name": "SAMU", "phone": "115" },
+    { "name": "Police", "phone": "110" },
+    { "name": "Maman", "phone": "0322123456" }
+  ],
+  "audioConfig": {
+    "language": "fr-MG",
+    "rate": 0.8,
+    "volume": 1
+  }
+}
